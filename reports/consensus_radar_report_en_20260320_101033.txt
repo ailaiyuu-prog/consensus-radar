@@ -1,0 +1,45 @@
+============================================================
+CONSENSUS RADAR REPORT
+Generated on: 2026-03-20 10:10:33
+============================================================
+
+TOP CONSENSUS THEMES:
+----------------------------------------
+1. AI
+   CI Score: 1.21/10
+   Avg Sentiment: Positive (0.005)
+   Geographic Coverage: Global
+   Total Mentions: 50
+   Emotion Consistency: 67.3%
+   Data Sources:
+     - Google Trends: 108
+     - Baidu Index: 46866
+     - Reddit Posts: 50
+
+2. BLOCKCHAIN
+   CI Score: 1.12/10
+   Avg Sentiment: Negative (-0.08)
+   Geographic Coverage: Global
+   Total Mentions: 50
+   Emotion Consistency: 68.4%
+   Data Sources:
+     - Google Trends: 116
+     - Baidu Index: 34142
+     - Reddit Posts: 50
+
+3. CLEAN ENERGY
+   CI Score: 1.07/10
+   Avg Sentiment: Positive (0.046)
+   Geographic Coverage: Global
+   Total Mentions: 50
+   Emotion Consistency: 67.0%
+   Data Sources:
+     - Google Trends: 118
+     - Baidu Index: 36197
+     - Reddit Posts: 50
+
+MOST GLOBALLY COVERED THEMES:
+----------------------------------------
+  + AI - Covered in 0 major regions
+  + blockchain - Covered in 0 major regions
+  + clean energy - Covered in 0 major regions

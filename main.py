@@ -22,7 +22,7 @@ from config import (
 
 from news_collector import NewsCollector
 from sentiment_analyzer import SentimentAnalyzer
-from report_generator import generate_consensus_report, save_report_to_file
+from report_generator import generate_consensus_report_bilingual, save_report_to_file
 
 def main(keywords=None):
     """
@@ -64,19 +64,21 @@ def main(keywords=None):
     
     # 第三步：生成报告
     print("\n[3/3] 正在生成共识报告...")
-    report_content = generate_consensus_report(consensus_scores)
-    output_filename = save_report_to_file(report_content, output_dir=OUTPUT_DIR)
+    full_report, cn_report, en_report = generate_consensus_report_bilingual(consensus_scores)
+    filepaths = save_report_to_file((full_report, cn_report, en_report), output_dir=OUTPUT_DIR, save_separate=True)
     print("✓ 报告生成完成")
     
     # 输出结果
     print(f"\n{'='*60}")
     print("共识雷达报告已生成！")
-    print(f"报告文件：{output_filename}")
+    print(f"双语完整版：{filepaths[0]}")
+    print(f"中文版：{filepaths[1]}")
+    print(f"English Version: {filepaths[2]}")
     print("="*60)
-    print("\n报告概览:")
-    print(report_content[:1500] + "..." if len(report_content) > 1500 else report_content)
+    print("\n报告概览 (中文):")
+    print(cn_report[:1500] + "..." if len(cn_report) > 1500 else cn_report)
     
-    return output_filename, report_content
+    return filepaths
 
 if __name__ == "__main__":
     try:
@@ -87,7 +89,7 @@ if __name__ == "__main__":
         else:
             keywords = None
         
-        output_file, content = main(keywords)
+        filepaths = main(keywords)
         
     except KeyboardInterrupt:
         print("\n\n程序已被用户中断")

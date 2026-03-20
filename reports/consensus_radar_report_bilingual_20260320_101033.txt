@@ -1,0 +1,94 @@
+============================================================
+共识雷达报告
+生成时间：2026-03-20 10:10:33
+============================================================
+
+🏆 热门共识主题:
+----------------------------------------
+1. AI
+   共识指数 (CI Score): 1.21/10
+   平均情绪：正向 (0.005)
+   地理覆盖：全球
+   总提及数：50
+   情绪一致性：67.3%
+   数据来源:
+     - Google 趋势：108
+     - 百度指数：46866
+     - Reddit 帖子：50
+
+2. BLOCKCHAIN
+   共识指数 (CI Score): 1.12/10
+   平均情绪：负向 (-0.08)
+   地理覆盖：全球
+   总提及数：50
+   情绪一致性：68.4%
+   数据来源:
+     - Google 趋势：116
+     - 百度指数：34142
+     - Reddit 帖子：50
+
+3. CLEAN ENERGY
+   共识指数 (CI Score): 1.07/10
+   平均情绪：正向 (0.046)
+   地理覆盖：全球
+   总提及数：50
+   情绪一致性：67.0%
+   数据来源:
+     - Google 趋势：118
+     - 百度指数：36197
+     - Reddit 帖子：50
+
+🌍 全球覆盖最广主题:
+----------------------------------------
+  + AI - 覆盖 0 个主要区域
+  + blockchain - 覆盖 0 个主要区域
+  + clean energy - 覆盖 0 个主要区域
+
+
+============================================================
+
+============================================================
+CONSENSUS RADAR REPORT
+Generated on: 2026-03-20 10:10:33
+============================================================
+
+TOP CONSENSUS THEMES:
+----------------------------------------
+1. AI
+   CI Score: 1.21/10
+   Avg Sentiment: Positive (0.005)
+   Geographic Coverage: Global
+   Total Mentions: 50
+   Emotion Consistency: 67.3%
+   Data Sources:
+     - Google Trends: 108
+     - Baidu Index: 46866
+     - Reddit Posts: 50
+
+2. BLOCKCHAIN
+   CI Score: 1.12/10
+   Avg Sentiment: Negative (-0.08)
+   Geographic Coverage: Global
+   Total Mentions: 50
+   Emotion Consistency: 68.4%
+   Data Sources:
+     - Google Trends: 116
+     - Baidu Index: 34142
+     - Reddit Posts: 50
+
+3. CLEAN ENERGY
+   CI Score: 1.07/10
+   Avg Sentiment: Positive (0.046)
+   Geographic Coverage: Global
+   Total Mentions: 50
+   Emotion Consistency: 67.0%
+   Data Sources:
+     - Google Trends: 118
+     - Baidu Index: 36197
+     - Reddit Posts: 50
+
+MOST GLOBALLY COVERED THEMES:
+----------------------------------------
+  + AI - Covered in 0 major regions
+  + blockchain - Covered in 0 major regions
+  + clean energy - Covered in 0 major regions
